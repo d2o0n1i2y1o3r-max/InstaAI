@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { API_URL } from '@/lib/config';
 
 interface Product {
   _id: string;
@@ -37,7 +38,7 @@ export default function ProductsPage() {
 
   const fetchProducts = async () => {
     try {
-      const res = await fetch('http://localhost:3000/api/products');
+      const res = await fetch(`${API_URL}/api/products`);
       const data = await res.json();
       setProducts(data);
     } catch (error) {
@@ -51,8 +52,8 @@ export default function ProductsPage() {
     e.preventDefault();
     try {
       const url = editingProduct
-        ? `http://localhost:3000/api/products/${editingProduct._id}`
-        : 'http://localhost:3000/api/products';
+        ? `${API_URL}/api/products/${editingProduct._id}`
+        : `${API_URL}/api/products`;
       const method = editingProduct ? 'PUT' : 'POST';
 
       const payload = {
@@ -104,7 +105,7 @@ export default function ProductsPage() {
   const handleDelete = async (id: string) => {
     if (!confirm('Mahsulotni o\'chirishni tasdiqlaysizmi?')) return;
     try {
-      await fetch(`http://localhost:3000/api/products/${id}`, { method: 'DELETE' });
+      await fetch(`${API_URL}/api/products/${id}`, { method: 'DELETE' });
       fetchProducts();
     } catch (error) {
       console.error('Error deleting product:', error);

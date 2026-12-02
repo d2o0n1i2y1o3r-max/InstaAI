@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { API_URL } from '@/lib/config';
 
 interface Stats {
   total: number;
@@ -24,7 +25,7 @@ export default function Home() {
 
   const fetchStats = async () => {
     try {
-      const res = await fetch('http://localhost:3000/api/orders/stats/summary');
+      const res = await fetch(`${API_URL}/api/orders/stats/summary`);
       const data = await res.json();
       setStats(data);
     } catch (error) {

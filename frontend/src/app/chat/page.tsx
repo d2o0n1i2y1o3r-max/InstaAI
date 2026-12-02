@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { API_URL } from '@/lib/config';
 
 interface Message {
   role: 'user' | 'assistant';
@@ -20,7 +21,7 @@ export default function ChatTestPage() {
 
   const fetchProducts = async () => {
     try {
-      const res = await fetch('http://localhost:3000/api/products');
+      const res = await fetch(`${API_URL}/api/products`);
       const data = await res.json();
       setProducts(data);
     } catch (error) {
@@ -37,7 +38,7 @@ export default function ChatTestPage() {
     setLoading(true);
 
     try {
-      const res = await fetch('http://localhost:3000/api/chat/test', {
+      const res = await fetch(`${API_URL}/api/chat/test`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
