@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Mahsulotlar",
+    "orders": "Buyurtmalar",
+    "chat": "AI Chat Test",
+    "back": "Orqaga"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalOrders": "Jami buyurtmalar",
+    "pending": "Kutilmoqda",
+    "confirmed": "Tasdiqlangan",
+    "processing": "Jarayonda",
+    "shipped": "Yetkazilmoqda",
+    "delivered": "Yetkazib berildi",
+    "cancelled": "Bekor qilindi",
+    "totalRevenue": "Jami daromad"
+  },
+  "products": {
+    "title": "Mahsulotlar ro'yxati",
+    "addNew": "+ Yangi mahsulot",
+    "name": "Nomi",
+    "price": "Narxi",
+    "category": "Kategoriya",
+    "status": "Holati",
+    "available": "Mavjud",
+    "notAvailable": "Mavjud emas",
+    "actions": "Amallar",
+    "edit": "Tahrirlash",
+    "delete": "O'chirish",
+    "addTitle": "Yangi mahsulot",
+    "editTitle": "Mahsulotni tahrirlash",
+    "description": "Tavsif",
+    "sizes": "O'lchamlar (vergul bilan)",
+    "colors": "Ranglar (vergul bilan)",
+    "imageUrl": "Rasm URL",
+    "cancel": "Bekor qilish",
+    "save": "Saqlash",
+    "deleteConfirm": "Mahsulotni o'chirishni tasdiqlaysizmi?",
+    "loading": "Yuklanmoqda...",
+    "productCount": "Mahsulotlar bazasi"
+  },
+  "orders": {
+    "title": "Buyurtmalar ro'yxati",
+    "customer": "Mijoz",
+    "product": "Mahsulot",
+    "address": "Manzil",
+    "price": "Narx",
+    "status": "Holat",
+    "date": "Sana",
+    "actions": "Amallar",
+    "filterAll": "Barchasi",
+    "filterPending": "Kutilmoqda",
+    "filterConfirmed": "Tasdiqlangan",
+    "filterProcessing": "Jarayonda",
+    "filterShipped": "Yetkazilmoqda",
+    "filterDelivered": "Yetkazib berildi",
+    "filterCancelled": "Bekor qilindi",
+    "loading": "Yuklanmoqda..."
+  },
+  "chat": {
+    "title": "AI Sotuv-menejer bilan suhbat",
+    "subtitle": "Mijoz sifatida test qiling",
+    "placeholder": "Xabar yozing...",
+    "send": "Yuborish",
+    "typing": "Yozilmoqda...",
+    "startChat": "Suhbatni boshlash uchun xabar yuboring",
+    "productCount": "Mahsulotlar bazasi"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "edit": "Tahrirlash",
+    "confirm": "Tasdiqlash"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "chat": "AI Chat Test",
+    "back": "Back"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalOrders": "Total Orders",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "processing": "Processing",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "totalRevenue": "Total Revenue"
+  },
+  "products": {
+    "title": "Products List",
+    "addNew": "+ New Product",
+    "name": "Name",
+    "price": "Price",
+    "category": "Category",
+    "status": "Status",
+    "available": "Available",
+    "notAvailable": "Not Available",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "addTitle": "New Product",
+    "editTitle": "Edit Product",
+    "description": "Description",
+    "sizes": "Sizes (comma separated)",
+    "colors": "Colors (comma separated)",
+    "imageUrl": "Image URL",
+    "cancel": "Cancel",
+    "save": "Save",
+    "deleteConfirm": "Are you sure you want to delete this product?",
+    "loading": "Loading...",
+    "productCount": "Products Database"
+  },
+  "orders": {
+    "title": "Orders List",
+    "customer": "Customer",
+    "product": "Product",
+    "address": "Address",
+    "price": "Price",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions",
+    "filterAll": "All",
+    "filterPending": "Pending",
+    "filterConfirmed": "Confirmed",
+    "filterProcessing": "Processing",
+    "filterShipped": "Shipped",
+    "filterDelivered": "Delivered",
+    "filterCancelled": "Cancelled",
+    "loading": "Loading..."
+  },
+  "chat": {
+    "title": "Chat with AI Sales Manager",
+    "subtitle": "Test as a customer",
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "typing": "Typing...",
+    "startChat": "Send a message to start chatting",
+    "productCount": "Products Database"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm"
+  }
+}

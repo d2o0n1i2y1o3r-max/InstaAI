@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "dashboard": "Панель",
+    "products": "Продукты",
+    "orders": "Заказы",
+    "chat": "AI Чат Тест",
+    "back": "Назад"
+  },
+  "dashboard": {
+    "title": "Панель",
+    "totalOrders": "Всего заказов",
+    "pending": "Ожидает",
+    "confirmed": "Подтверждено",
+    "processing": "В обработке",
+    "shipped": "Отправлено",
+    "delivered": "Доставлено",
+    "cancelled": "Отменено",
+    "totalRevenue": "Общая выручка"
+  },
+  "products": {
+    "title": "Список продуктов",
+    "addNew": "+ Новый продукт",
+    "name": "Название",
+    "price": "Цена",
+    "category": "Категория",
+    "status": "Статус",
+    "available": "Доступен",
+    "notAvailable": "Недоступен",
+    "actions": "Действия",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "addTitle": "Новый продукт",
+    "editTitle": "Редактировать продукт",
+    "description": "Описание",
+    "sizes": "Размеры (через запятую)",
+    "colors": "Цвета (через запятую)",
+    "imageUrl": "URL изображения",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "deleteConfirm": "Вы уверены, что хотите удалить этот продукт?",
+    "loading": "Загрузка...",
+    "productCount": "База продуктов"
+  },
+  "orders": {
+    "title": "Список заказов",
+    "customer": "Клиент",
+    "product": "Продукт",
+    "address": "Адрес",
+    "price": "Цена",
+    "status": "Статус",
+    "date": "Дата",
+    "actions": "Действия",
+    "filterAll": "Все",
+    "filterPending": "Ожидает",
+    "filterConfirmed": "Подтверждено",
+    "filterProcessing": "В обработке",
+    "filterShipped": "Отправлено",
+    "filterDelivered": "Доставлено",
+    "filterCancelled": "Отменено",
+    "loading": "Загрузка..."
+  },
+  "chat": {
+    "title": "Чат с AI менеджером продаж",
+    "subtitle": "Тест как клиент",
+    "placeholder": "Введите сообщение...",
+    "send": "Отправить",
+    "typing": "Печатает...",
+    "startChat": "Отправьте сообщение, чтобы начать чат",
+    "productCount": "База продуктов"
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "confirm": "Подтвердить"
+  }
+}
