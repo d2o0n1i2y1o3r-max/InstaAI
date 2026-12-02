@@ -76,5 +76,19 @@
     "delete": "Delete",
     "edit": "Edit",
     "confirm": "Confirm"
+  },
+  "landing": {
+    "title": "Instagram AI CRM",
+    "subtitle": "AI-powered Instagram Direct management, order collection and management system",
+    "feature1Title": "AI Sales Manager",
+    "feature1Desc": "Friendly conversation with customers in Uzbek, order collection",
+    "feature2Title": "Order Management",
+    "feature2Desc": "Automatic saving to Google Sheets, Telegram and MongoDB",
+    "feature3Title": "Admin Panel",
+    "feature3Desc": "Manage products and orders, statistics",
+    "cta": "Get Started",
+    "stat1": "Active stores",
+    "stat2": "Orders received",
+    "stat3": "24/7 operation"
   }
 }

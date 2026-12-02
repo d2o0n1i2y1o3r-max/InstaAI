@@ -76,5 +76,19 @@
     "delete": "Удалить",
     "edit": "Редактировать",
     "confirm": "Подтвердить"
+  },
+  "landing": {
+    "title": "Instagram AI CRM",
+    "subtitle": "AI-powered Instagram Direct управление, сбор заказов и система управления",
+    "feature1Title": "AI Менеджер продаж",
+    "feature1Desc": "Дружеский разговор с клиентами на узбекском, сбор заказов",
+    "feature2Title": "Управление заказами",
+    "feature2Desc": "Автоматическое сохранение в Google Sheets, Telegram и MongoDB",
+    "feature3Title": "Админ панель",
+    "feature3Desc": "Управление продуктами и заказами, статистика",
+    "cta": "Начать",
+    "stat1": "Активных магазинов",
+    "stat2": "Полученных заказов",
+    "stat3": "24/7 работа"
   }
 }

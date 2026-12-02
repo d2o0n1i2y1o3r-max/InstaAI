@@ -76,5 +76,19 @@
     "delete": "O'chirish",
     "edit": "Tahrirlash",
     "confirm": "Tasdiqlash"
+  },
+  "landing": {
+    "title": "Instagram AI CRM",
+    "subtitle": "Instagram Direct xabarlarni AI bilan avtomatik boshqarish, buyurtmalarni yig'ish va boshqarish tizimi",
+    "feature1Title": "AI Sotuv-menejer",
+    "feature1Desc": "Mijozlar bilan o'zbek tilida samimiy suhbat, buyurtma yig'ish",
+    "feature2Title": "Buyurtma Boshqaruvi",
+    "feature2Desc": "Google Sheets, Telegram va MongoDB ga avtomatik saqlash",
+    "feature3Title": "Admin Panel",
+    "feature3Desc": "Mahsulotlar va buyurtmalarni boshqarish, statistika",
+    "cta": "Kirish",
+    "stat1": "Faol do'konlar",
+    "stat2": "Tushgan buyurtmalar",
+    "stat3": "24/7 ishlash"
   }
 }
