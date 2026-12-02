@@ -8,7 +8,7 @@
     "dev": "nodemon src/server.js",
     "seed": "node seed.js",
     "test:sheets": "node test-sheets.js",
-    "vercel-build": "echo 'Backend build complete'"
+    "build": "echo 'Backend build complete'"
   },
   "dependencies": {
     "express": "^4.18.2",
