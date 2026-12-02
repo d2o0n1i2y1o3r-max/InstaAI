@@ -56,7 +56,7 @@ export default function ChatTestPage() {
 
       if (data.orderReady && data.orderData) {
         console.log('Order ready:', data.orderData);
-        alert('Buyurtma tayyor! Ma\'lumotlar:', JSON.stringify(data.orderData, null, 2));
+        alert(`Buyurtma tayyor!\nMa'lumotlar:\n${JSON.stringify(data.orderData, null, 2)}`);
       }
     } catch (error) {
       console.error('Error:', error);
